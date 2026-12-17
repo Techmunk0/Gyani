@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123b50"><meta name="description" content="Gyani - your personal AI medical learning companion">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="stylesheet" href="/styles.css">
+<title>Gyani | Medical Learning</title>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span class="brandmark">G</span><span>gyani<small>MEDICAL LEARNING</small></span></a><button id="installBtn" class="outline hidden">Install app</button></header>
+<main>
+<section id="home" class="screen active">
+  <div class="hero"><div><p class="eyebrow">YOUR PERSONAL AI MEDICAL TEACHER</p><h1>Learn medicine.<br><em>Understand deeply.</em></h1><p class="muted light">A calmer, clearer way to master your medical syllabus — one topic at a time.</p><button class="primary" id="startLearning">Start learning <span>→</span></button></div><div class="hero-art"><div class="orbit">✚</div><div class="heart">♡</div><span>LEARN · PRACTISE · MASTER</span></div></div>
+  <div class="section-head"><div><p class="eyebrow">YOUR CLASSROOM</p><h2>Choose a subject</h2></div><span id="overall" class="progress-label">0% completed</span></div>
+  <div id="subjects" class="subject-grid"></div>
+  <div class="continue-card"><div class="continue-icon">✦</div><div><b>Need help understanding something?</b><p>Ask Gyani to explain a concept in simpler words.</p></div><button class="text-btn" data-go="ask">Ask Gyani →</button></div>
+</section>
+<section id="learn" class="screen">
+  <button class="back" data-go="home">← All subjects</button><p class="eyebrow" id="crumb">SUBJECT</p><h1 id="subjectTitle">Anatomy</h1><p class="muted" id="subjectDesc"></p><div id="unitList"></div>
+</section>
+<section id="lesson" class="screen">
+  <button class="back" data-go="learn">← Back to topics</button><p class="eyebrow" id="lessonCrumb"></p><h1 id="lessonTitle"></h1><div class="lesson-meta"><span>STUDY NOTE</span><span id="lessonStatus">Not started</span></div><article id="lessonBody" class="lesson-body"></article>
+  <div class="lesson-actions"><button class="secondary" id="askAbout">Ask Gyani about this</button><button class="primary" id="markDone">Mark as understood ✓</button></div>
+  <div class="quiz-card"><p class="eyebrow">QUICK KNOWLEDGE CHECK</p><h3>Test your understanding</h3><div id="quiz"></div></div>
+</section>
+<section id="ask" class="screen">
+  <p class="eyebrow">YOUR STUDY COMPANION</p><h1>Ask <em>Gyani.</em></h1><p class="muted">Ask a medical learning question, request a simpler explanation or explore a clinical connection.</p>
+  <div class="chat-window"><div class="gyani-message"><span class="avatar">G</span><div><b>Gyani</b><p>Hello! I'm Gyani, your medical learning companion. What would you like to understand today?</p></div></div><div id="messages"></div><div class="chat-input"><textarea id="question" rows="2" placeholder="Ask a question about anatomy, physiology or cardiac technology…"></textarea><button id="send" aria-label="Send question">↑</button></div><p class="tiny">Educational support only. Verify clinical decisions with qualified professionals and current guidelines.</p></div>
+  <div class="suggestions"><button>Explain cardiac cycle simply</button><button>What is an ECG?</button><button>Difference between arteries and veins</button></div>
+</section>
+<section id="progress" class="screen"><p class="eyebrow">YOUR LEARNING JOURNEY</p><h1>Your progress</h1><div class="stat-grid"><div class="stat"><strong id="doneCount">0</strong><span>Topics completed</span></div><div class="stat"><strong id="totalCount">0</strong><span>Topics available</span></div><div class="stat"><strong id="quizCount">0</strong><span>Quiz answers correct</span></div></div><div id="progressSubjects"></div></section>
+<section id="profile" class="screen"><p class="eyebrow">YOUR SPACE</p><h1>Profile</h1><div class="profile-card"><div class="avatar big">G</div><label for="studentName">Your name</label><input id="studentName" placeholder="Enter your name"><button id="saveName" class="primary">Save profile</button><p class="tiny">Your progress is saved locally in this browser on this device.</p></div><div class="notice"><b>Mini version</b><p>This is a lightweight starter app. Cloud sync, account login, Google Drive and live voice are not connected yet.</p></div></section>
+</main>
+<nav class="bottom-nav"><button class="nav active" data-go="home"><span>⌂</span>Home</button><button class="nav" data-go="learn"><span>▤</span>Learn</button><button class="nav ask-nav" data-go="ask"><span>✦</span>Ask Gyani</button><button class="nav" data-go="progress"><span>◔</span>Progress</button><button class="nav" data-go="profile"><span>○</span>Profile</button></nav>
+<script src="/app.js"></script>
+</body></html>
